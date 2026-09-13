@@ -58,9 +58,7 @@ public class CSVDataParser implements DataParser {
         } catch (IOException e) {
             throw new IllegalStateException(
                     "Failed to parse CSV file: "
-                            + filename,
-                    e
-            );
+                            + filename, e);
         }
     }
 
